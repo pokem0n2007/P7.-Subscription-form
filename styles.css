@@ -1,0 +1,98 @@
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #ffb6c1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Карточка */
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  padding: 15px 32px 28px; /* добавлен верхний отступ */
+  overflow: hidden;
+  max-width: 380px;
+}
+
+/* Изображение */
+.icon {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px; /* одинаковое скругление всех углов */
+  margin-bottom: 20px;
+}
+
+/* Заголовок и текст */
+h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #000;
+}
+
+p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+/* Поле ввода */
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #999;
+  border-radius: 6px;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.error {
+  color: #ff5c5c;
+  font-size: 14px;
+  height: 18px;
+  margin: 4px 0;
+}
+
+/* Кнопка */
+.btn {
+  margin-top: 15px;
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+dialog {
+  border: none;
+  border-radius: 14px;
+  padding: 25px 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.emoji {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
